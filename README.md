@@ -1,42 +1,25 @@
 Assignment 2 – Database Integration
 
-Application Features
+Description:
+Enhances the Personal Profile Web Application by integrating a database to store and manage student information.
 
-Add Student Profile
+Application Features:
+- Add Student Profile
+- View All Student Profiles
+- Search Student Profile using Student ID
+- Delete Student Profile
+- Database Integration using JDBC
+- Purple Neon User Interface
 
-View All Student Profiles
 
-Search Student Profile using Student ID
-
-Delete Student Profile
-
-Database Integration using JDBC
-
-Purple Neon User Interface
-
-Project Structure
-
-src – Java Servlet, Model and Database Connection classes
-
-web – HTML and JSP pages
-
-nbproject – NetBeans project configuration
-
-How to Run
-
-Open NetBeans IDE 8.2.
-
-Open the PersonalProfile project.
-
-Start the GlassFish Server.
-
-Ensure the StudentProfilesDB database is available.
-
-Right-click the project and select Run.
-
-Submit a student profile.
-
-View, search and delete student profiles.
+How to Run:
+1. Open NetBeans IDE 8.2.
+2. Open the PersonalProfile project.
+3. Start the GlassFish Server.
+4. Ensure the StudentProfilesDB database is available.
+5. Right-click the project and select Run.
+6. Submit a student profile.
+7. View, search and delete student profiles.
 
 Screenshots
 
